@@ -18,11 +18,11 @@ Herramienta profesional acelerada por GPU diseñada específicamente para taller
 
 ---
 
-## 📥 Descarga Directa (Versión Portable para Windows)
+## 📥 Descarga Directa (Versión Portable para Windows y Linux)
 
-1. Ve a la sección **[Releases](/carcamcruz26-dotcom/Rastera-DTF-pro-Oficial)** (en la columna derecha o haciendo clic en el enlace).
-2. Descarga el archivo ejecutable **`.exe`**.
-3. **¡Listo!** Es una aplicación **100% portable** (no requiere instalación): solo haz doble clic para ejecutarla.
+1. Ve a la sección **[Releases](../../releases)** (en la columna derecha o haciendo clic en el enlace).
+2. Descarga el archivo ejecutable **`.exe`** (Windows) o **`.AppImage` / `.deb`** (Linux).
+3. **¡Listo!** En Windows es una aplicación **100% portable** (no requiere instalación): solo haz doble clic para ejecutarla.
 
 > ⏳ **Prueba Gratuita:** Incluye **5 días de prueba gratis** desde la primera vez que abres el programa.
 
@@ -33,9 +33,9 @@ Herramienta profesional acelerada por GPU diseñada específicamente para taller
 Al finalizar tus 5 días de prueba gratuita:
 1. Copia tu **Código de Equipo (ID)** que aparece en la ventana de activación.
 2. Envíalo directamente a soporte para recibir tu clave permanente:
-   * 💬 **WhatsApp:** [Tu enlace o número aquí]
-   * 📧 **Correo:** [Tu correo aquí]
-   * 🌐 **Redes Sociales:** [Tu página de Facebook / Instagram / TikTok]
+   * 💬 **WhatsApp:** +52 5627226848
+   * 📧 **Correo:** carcamcruz26@gmail.com
+   * 🌐 **Redes Sociales:** https://www.facebook.com/landmark.morales?locale=es_LA
 
 ---
 *Desarrollado por Carlos Campos.*
