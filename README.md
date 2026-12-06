@@ -20,7 +20,7 @@ Herramienta profesional acelerada por GPU diseñada específicamente para taller
 
 ## 📥 Descarga Directa (Versión Portable para Windows)
 
-1. Ve a la sección **[Releases](/carcamcruz26-dotcom/Rastera-DTF-pro-Oficial/releases)** (en la columna derecha o haciendo clic en el enlace).
+1. Ve a la sección **[Releases](/carcamcruz26-dotcom/Rastera-DTF-pro-Oficial)** (en la columna derecha o haciendo clic en el enlace).
 2. Descarga el archivo ejecutable **`.exe`**.
 3. **¡Listo!** Es una aplicación **100% portable** (no requiere instalación): solo haz doble clic para ejecutarla.
 
